@@ -42,7 +42,7 @@ v2 scores lower on purpose. When I looked at which words the v1 model relied on,
 ## Run it locally
 
 ```bash
-git clone https://github.com/<your-username>/fake-news-detector.git
+git clone https://github.com/niladridutta906-cloud/fake-news-detector.git
 cd fake-news-detector
 pip install -r requirements.txt
 streamlit run app.py
